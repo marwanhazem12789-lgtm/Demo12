@@ -1,0 +1,37 @@
+﻿<Page x:Class="New_E_Commerce.Admin_Panel"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:New_E_Commerce"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Admin_Panel">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="10">
+            <TextBlock Text="Product Name:"/>
+            <TextBox Name="txtAdminName" Margin="0,5,0,10"/>
+
+            <TextBlock Text="Price:"/>
+            <TextBox Name="txtAdminPrice" Margin="0,5,0,10"/>
+
+            <TextBlock Text="Category:"/>
+            <TextBox Name="txtAdminCategory" Margin="0,5,0,10"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Content="Add" Click="btnAdd_Click" Width="80" Margin="5" Background="Green" Foreground="White"/>
+                <Button Content="Update" Click="btnUpdate_Click" Width="80" Margin="5" Background="Orange"/>
+                <Button Content="Delete" Click="btnDelete_Click" Width="80" Margin="5" Background="Red" Foreground="White"/>
+            </StackPanel>
+        </StackPanel>
+
+        <DataGrid Name="dgProducts" Grid.Row="1" AutoGenerateColumns="True" IsReadOnly="True" 
+              Margin="10"/>
+    </Grid>
+</Page>
